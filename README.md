@@ -3,7 +3,7 @@
 A production-grade, real-time event stream monitoring dashboard built on Apache Kafka.
 Visualises live event throughput, topic partitioning, and consumer group lag — zero configuration required.
 
-![CI](https://github.com/your-username/kafka-stream-monitor/actions/workflows/ci.yml/badge.svg)
+![demo](https://github.com/user-attachments/assets/d27ec637-f7e3-400e-8876-df081b5c334e)
 
 ---
 
